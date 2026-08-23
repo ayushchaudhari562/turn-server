@@ -18,7 +18,6 @@ func CreateBindingResponse(
 	if ip == nil {
 		return nil
 	}
-
 	ipValue := binary.BigEndian.Uint32(ip)
 	xorIP := ipValue ^ MagicCookie
 	xorPort := uint16(clientAddr.Port) ^ uint16(MagicCookie>>16)
