@@ -415,7 +415,7 @@ Hard: The number of requests cannot exceed the threshold.
 
 Soft: Requests can exceed the threshold for a short period.
 
-Rate limiting at different levels. In this chapter, we only talked about rate limiting at the application level (HTTP: layer 7). It is possible to apply rate limiting at other layers. For example, you can apply rate limiting by IP addresses using Iptables [15] (IP: layer 3). Note: The Open Systems Interconnection model (OSI model) has 7 layers [16]: Layer 1: Physical layer, Layer 2: Data link layer, Layer 3: Network layer, Layer 4: Transport layer, Layer 5: Session layer, Layer 6: Presentation layer, Layer 7: Application layer.
+<!-- Rate limiting at different levels. In this chapter, we only talked about rate limiting at the application level (HTTP: layer 7). It is possible to apply rate limiting at other layers. For example, you can apply rate limiting by IP addresses using Iptables [15] (IP: layer 3). Note: The Open Systems Interconnection model (OSI model) has 7 layers [16]: Layer 1: Physical layer, Layer 2: Data link layer, Layer 3: Network layer, Layer 4: Transport layer, Layer 5: Session layer, Layer 6: Presentation layer, Layer 7: Application layer. -->
 
 Avoid being rate limited. Design your client with best practices:
 
@@ -427,4 +427,3 @@ Include code to catch exceptions or errors so your client can gracefully recover
 
 Add sufficient back off time to retry logic.
 
-Congratulations on getting this far! Now give yourself a pat on the back. Good job!
