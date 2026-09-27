@@ -23,17 +23,14 @@ func CreateBindingResponse(
 	xorPort := uint16(clientAddr.Port) ^ uint16(MagicCookie>>16)
 
 	packet := make([]byte, 32)
-
 	binary.BigEndian.PutUint16(packet[0:2], BindingResponse)
 	binary.BigEndian.PutUint16(packet[2:4], 12)
 	binary.BigEndian.PutUint32(packet[4:8], MagicCookie)
 	copy(packet[8:20], transactionID[:])
-
 	binary.BigEndian.PutUint16(packet[20:22], XORMappedAddress)
 	binary.BigEndian.PutUint16(packet[22:24], 8)
 	packet[24] = 0
 	packet[25] = 0x01
-
 	binary.BigEndian.PutUint16(packet[26:28], xorPort)
 	binary.BigEndian.PutUint32(packet[28:32], xorIP)
 	return packet

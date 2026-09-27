@@ -21,3 +21,5 @@ func ParserHeader (data []byte)(*Header ,error){
 	}
 	return header, nil;
 }
+
+//magicCookie data info ::
